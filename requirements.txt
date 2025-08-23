@@ -1,0 +1,6 @@
+langchain_groq
+langchain
+langchain_community
+pandas
+python-dotenv
+sqlalchemy
